@@ -9,7 +9,7 @@ from linebot.v3.messaging import (
 import requests
 import os
 
-configuration = Configuration(access_token='qLbKnAlbpD/iANcZSLNdx7d+CmpxejEKwyLNoRJ2QgddXB8J6qUdFonAfZ5B39FvJaDqLuw6BXxe8ohG4+xRZDB9f+u0WyjmP/U2KzUMjIsI6dulutB0gVQNSWQ2Q/a8X/f9YVYC6QSA3VM3dQQd5gdB04t89/1O/w1cDnyilFU=')
+configuration = Configuration(access_token=os.getenv('CHANNEL_ACCESS_TOKEN'))
 
 with ApiClient(configuration) as api_client:
     line_bot_api = MessagingApi(api_client)

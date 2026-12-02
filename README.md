@@ -37,11 +37,11 @@ AI-Line-Bot/
    pip install -r requirements.txt
    ```
 
-2. 設定環境變數（金鑰不寫進程式碼，`.env` 已列入 `.gitignore`）
+2. 設定金鑰：在 `AI-Line-Bot/` 資料夾建立 `.env` 檔（已列入 `.gitignore`，不會被上傳）
 
-   ```bash
-   export CHANNEL_ACCESS_TOKEN=你的 Channel Access Token
-   export CHANNEL_SECRET=你的 Channel Secret
+   ```
+   CHANNEL_ACCESS_TOKEN=你的 Channel Access Token
+   CHANNEL_SECRET=你的 Channel Secret
    ```
 
 3. 建立圖文選單（只需執行一次）

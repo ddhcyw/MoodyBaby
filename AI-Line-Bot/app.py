@@ -14,6 +14,10 @@ from linebot.v3.messaging import (
 )
 from linebot.v3.webhooks import MessageEvent, TextMessageContent
 import os
+from dotenv import load_dotenv
+
+# 從同資料夾的 .env 讀取 CHANNEL_ACCESS_TOKEN、CHANNEL_SECRET
+load_dotenv()
 
 app = Flask(__name__)
 

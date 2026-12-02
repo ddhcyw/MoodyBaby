@@ -55,9 +55,12 @@ def home():
 
 @app.route("/callback", methods=['POST'])
 def callback():
-    signature = request.headers['X-Line-Signature']
+    signature = request.headers.get('X-Line-Signature')
+    if not signature:
+        abort(400)
     body = request.get_data(as_text=True)
-    app.logger.info("Request body: " + body)
+    # 不記錄 body 內容，避免把使用者訊息寫進 log
+    app.logger.info("Received webhook request")
 
     try:
         line_handler.handle(body, signature)
